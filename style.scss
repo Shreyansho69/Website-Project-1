@@ -1,0 +1,403 @@
+@font-face {
+  font-family: ob;
+  src: url(./font/Orbitron-VariableFont_wght.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: ob;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+main {
+  background-color: white;
+  padding: 5px;
+  height: 100%;
+  width: 100%;
+  color: white;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 10% 55% 35%;
+  flex-wrap: wrap;
+  grid-template-areas:
+    "nav nav nav nav"
+    "section section section section"
+    "footer footer footer footer";
+  position: relative;
+  overflow: hidden;
+
+  nav {
+    background-color: #252222;
+    grid-area: nav;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+
+    h4 {
+      font-size: 35px;
+    }
+
+    #mid {
+      display: flex;
+      flex-direction: row;
+      gap: 40px;
+      a {
+        display: inline-block;
+        text-decoration: none;
+        color: white;
+        gap: 40px;
+        font-weight: 700;
+      }
+    }
+    button {
+      height: 40px;
+      width: 190px;
+      padding: 10px 5px;
+      border: none;
+      border-radius: 5px;
+      background-color: #cdf44b;
+      font-size: 20px;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+    }
+  }
+  section {
+    background-color: rgb(254, 254, 254);
+    grid-area: section;
+    border-radius: 20px;
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+    #mid-left {
+      background-color: #cdf44b;
+      width: 75%;
+      border-radius: 10px;
+      padding: 35px;
+      h1 {
+        font-size: 75px;
+        font-weight: 500;
+        color: #252222;
+      }
+      p {
+        margin: 20px;
+        color: #252222;
+        width: 70%;
+      }
+
+      button {
+        margin: 30px 10px;
+        background-color: #252222;
+        height: 50px;
+        width: 150px;
+        color: #cdf44b;
+        border: none;
+        border-radius: 10px;
+        font-size: 15px;
+      }
+    }
+    #mid-right {
+      width: 25%;
+      border-radius: 25px;
+      overflow: hidden;
+
+      img {
+        position: relative;
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: bottom;
+        overflow: hidden;
+        border-radius: 20px;
+      }
+    }
+  }
+  footer {
+    background-color: rgb(245, 247, 247);
+    grid-area: footer;
+    border-radius: 20px;
+    display: flex;
+    padding: 10px;
+    gap: 10px;
+    margin: 2px;
+    #bottom-left {
+      background-color: rgb(36, 37, 37);
+      width: 20%;
+      border-radius: 10px;
+      padding: 10px;
+      h1 {
+        font-size: 45px;
+        display: flex;
+        flex-direction: column;
+      }
+    }
+    #bottom-right {
+      width: 80%;
+      background-color: rgb(255, 255, 255);
+      border-radius: 10px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 60% 40%;
+      grid-template-areas:
+        "box1 box2 box3 "
+        "box4 box4 box4";
+      overflow: hidden;
+      padding: 10px 10px;
+
+      flex-wrap: wrap;
+      gap: 10px;
+      overflow: hidden;
+      #box1 {
+        background-color: rgb(213, 201, 213);
+        color: #252222;
+        padding: 10px;
+        grid-area: box1;
+        border-radius: 10px;
+        p {
+          margin: 5px;
+        }
+      }
+      #box2 {
+        background-color: rgb(213, 201, 213);
+        color: #252222;
+        grid-area: box2;
+        border-radius: 10px;
+        p {
+          margin: 5px;
+        }
+      }
+      #box3 {
+        background-color: rgb(213, 201, 213);
+        color: #252222;
+        grid-area: box3;
+        border-radius: 10px;
+        p {
+          margin: 5px;
+        }
+      }
+      #box4 {
+        background-image: url(sp3.jpg);
+        width: 100%;
+        grid-area: box4;
+        border-radius: 10px;
+        margin: 5px;
+        background-size: cover;
+        background-position: bottom;
+        rotate: 180deg;
+        p {
+          margin: 5px;
+        }
+      }
+    }
+  }
+}
+
+#page1 {
+  height: 100%;
+  width: 100%;
+  background-color: royalblue;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 20% 80%;
+  grid-template-areas:
+    "header header header"
+    "section section section";
+  padding: 10px;
+  gap: 5px;
+  justify-content: space-around;
+
+  header {
+    background-color: mediumseagreen;
+    grid-area: header;
+    border-radius: 20px;
+    padding: 10px 40px;
+
+    h1 {
+      font-size: 80px;
+      font-weight: 400;
+      color: #252222;
+    }
+  }
+
+  section {
+    background-color: mediumseagreen;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+
+    #box1 {
+      border-radius: 20px;
+      padding: 20px;
+      background-color: #e0d9d9;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      h1 {
+        font-size: 40px;
+        color: #252222;
+      }
+      h2 {
+        color: #252222;
+        text-align: end;
+        position: absolute;
+        bottom: 0;
+        padding: 10px;
+      }
+      h3 {
+        padding: 20px;
+        color: #252222;
+      }
+    }
+    #box2 {
+      background-color: #cdf44b;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      padding: 20px;
+      h1 {
+        font-size: 35px;
+        color: #252222;
+      }
+      h2 {
+        color: #252222;
+        text-align: end;
+        position: absolute;
+        bottom: 0;
+        padding: 10px;
+      }
+      h3 {
+        padding: 20px;
+        color: #252222;
+      }
+    }
+    #box3 {
+      background-color: aquamarine;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      padding: 20px;
+      h1 {
+        font-size: 40px;
+        color: #252222;
+      }
+      h2 {
+        color: #252222;
+        text-align: end;
+        position: absolute;
+        bottom: 0;
+        padding: 10px;
+      }
+      h3 {
+        padding: 20px;
+        color: #252222;
+      }
+    }
+  }
+}
+
+#page2 {
+  height: 100%;
+  width: 100%;
+  background-color: #252222;
+  padding: 5px;
+  padding-bottom: 20px;
+  display: grid;
+  grid-template-rows: 20% 80%;
+  grid-template-areas:
+    "header header header header"
+    "section section section section";
+  gap: 10px;
+
+  header {
+    grid-area: header;
+
+    border-radius: 10px;
+
+    h1 {
+      font-size: 70px;
+      white-space: nowrap;
+      padding-left: 10px;
+      padding-top: 30px;
+    }
+  }
+
+  section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas: "box1 box2 box3 box4";
+    background-color: transparent;
+    #box1 {
+      grid-area: box1;
+      border-radius: 10px;
+      overflow: hidden;
+
+      img {
+        height: calc(70%-300px);
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 20px;
+      }
+      p {
+        margin: 10px;
+      }
+    }
+    #box2 {
+      grid-area: box2;
+      border-radius: 10px;
+      overflow: hidden;
+
+      img {
+        height: 70%;
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+        border-radius: 20px;
+      }
+      p {
+        margin: 10px;
+      }
+    }
+
+    #box3 {
+      grid-area: box3;
+      border-radius: 10px;
+      overflow: hidden;
+
+      img {
+        height: 70%;
+        width: 100%;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 20px;
+      }
+    }
+
+    #box4 {
+      grid-area: box4;
+      border-radius: 10px;
+      overflow: hidden;
+
+      img {
+        height: 70%;
+        width: 100%;
+        object-fit: cover;
+        object-position: bottom;
+        border-radius: 20px;
+      }
+      p {
+        margin: 10px;
+      }
+    }
+  }
+}
